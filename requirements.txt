@@ -2,3 +2,7 @@ Pillow
 pillow-heif
 PyMuPDF
 reportlab
+
+
+Need to create exe installler using the any ai
+upload the file ask to create a  .exe file for Windows install
